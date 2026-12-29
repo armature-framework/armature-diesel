@@ -28,7 +28,7 @@ tracing = ["dep:tracing"]
 [dependencies]
 # Diesel
 diesel = { version = "2.3", default-features = false }
-diesel-async = { version = "0.9", default-features = false }
+diesel-async = { version = "0.10", default-features = false }
 bb8 = { version = "0.9", optional = true }
 # Only needed to select a `Runtime` for deadpool's create/recycle timeouts;
 # `diesel-async`'s own `deadpool` feature does not enable `rt_tokio_1`.

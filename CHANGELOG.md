@@ -9,6 +9,10 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+### Changed
+
+- **Breaking:** requires `diesel-async` 0.10 (was 0.9). The crate re-exports `diesel_async`, and its pools hand out `diesel_async` connections.
+
 ## [0.4.0] - 2026-12-04
 
 ### Changed
